@@ -1,13 +1,16 @@
 # Hi, I'm Aditya Pavale
 
-Final-year Computer Science student at Amrita School of Engineering, Bengaluru (B.Tech 2027). I like building things that work end to end, from the data or database to the deployed app, and I care about getting the evaluation and the security right.
+Final-year Computer Science student at Amrita School of Computing, Bengaluru (B.Tech 2027). I like building things that work end to end, from the data or database to the deployed app, and I care about getting the evaluation and the security right.
+
+**Looking for:** internships and graduate trainee roles in software, data and ML, or security.
 
 ## What I'm working on
 
-- **Final-year project:** anomaly detection on 2.1M rows of ESA satellite telemetry, benchmarking LSTM, XGBoost and AutoEncoder hybrids under severe class imbalance (anomalies are 0.39% of the data).
+- **Final-year project, satellite telemetry anomaly detection:** 2.1M rows of ESA telemetry, benchmarking LSTM, XGBoost and autoencoder hybrids when anomalies are 0.39% of the data. Time-ordered evaluation with PR-AUC, which exposed three channels that leaked labels.
+- **Issue localization with code-graph retrieval:** ranks the files of a repository for a GitHub issue and scores the ranking against the files the real fix changed (124 tasks from fastapi, rich, requests and httpx; no hand labels). Compares BM25, TF-IDF, call-graph propagation and graph plus embeddings, and reports where it still fails.
 - **Zero-knowledge password vault:** Django app where encryption happens in the browser (AES-256-GCM, RSA sharing and signatures), tested in CI with pytest, Bandit, Semgrep and OWASP ZAP.
 
-Both are in private repos. I'm happy to walk through the code.
+These three are in private repos for now. I'm happy to walk through the code.
 
 ## Projects
 
@@ -18,12 +21,12 @@ Both are in private repos. I'm happy to walk through the code.
 | [Disaster Management](https://github.com/aditya-pavale/disaster-management-dl) | Disaster image classification with fine-tuned ResNet and DenseNet | PyTorch |
 | [Interactive Question Answering](https://github.com/aditya-pavale/interactive-question-answering-nlp) | Compares DeBERTa, DistilBERT, T5 and FLAN-T5 | PyTorch, Transformers |
 | [Viva Clarity Assessment](https://github.com/aditya-pavale/viva-clarity-assessment-nlp) | Rates how clearly students explain concepts in viva answers | Python, NLP |
-| [Stock Market Prediction](https://github.com/aditya-pavale/stock-market-prediction-ml) | Predicts daily price movement from technical indicators | Scikit-learn |
-| [Hostel Management System](https://github.com/aditya-pavale/hostel-management-system) | Room allocation and records with separate admin and student access | PHP, MySQL |
+
+More: [Stock Market Prediction](https://github.com/aditya-pavale/stock-market-prediction-ml) · [Hostel Management System](https://github.com/aditya-pavale/hostel-management-system)
 
 ## Experience
 
-- **Systems & HPC Intern, NARL (Dept. of Space, Govt. of India), Dec 2025 - Jan 2026:** ran distributed GPU jobs with SLURM and debugged CUDA and driver issues on the lab's cluster.
+- **Systems & HPC Intern, NARL (Dept. of Space, Govt. of India), Dec 2025 - Jan 2026:** ran GPU jobs on the lab's SLURM cluster for a fluid-dynamics project and fixed CUDA and driver version mismatches that stopped jobs from starting.
 - **AI & ML Intern, EduNoVerse Tech Solutions, Jun 2026.**
 
 ## Skills
@@ -35,4 +38,4 @@ Both are in private repos. I'm happy to walk through the code.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/aditya-pavale) · aspavale28@gmail.com
+[LinkedIn](https://www.linkedin.com/in/aditya-pavale-110456373/) · aspavale28@gmail.com
