@@ -4,15 +4,13 @@ Final-year Computer Science student at Amrita School of Computing, Bengaluru (B.
 
 **Looking for:** internships and graduate trainee roles in software, data and ML, or security.
 
-## What I'm working on
+## Featured projects
 
-- **Final-year project, satellite telemetry anomaly detection:** 2.1M rows of ESA telemetry, benchmarking LSTM, XGBoost and autoencoder hybrids when anomalies are 0.39% of the data. Time-ordered evaluation with PR-AUC, which exposed three channels that leaked labels.
-- **Issue localization with code-graph retrieval:** ranks the files of a repository for a GitHub issue and scores the ranking against the files the real fix changed (124 tasks from fastapi, rich, requests and httpx; no hand labels). Compares BM25, TF-IDF, call-graph propagation and graph plus embeddings, and reports where it still fails.
-- **Zero-knowledge password vault:** Django app where encryption happens in the browser (AES-256-GCM, RSA sharing and signatures), tested in CI with pytest, Bandit, Semgrep and OWASP ZAP.
+- **[Satellite Telemetry Anomaly Detection](https://github.com/aditya-pavale/Satellite-Telemetry-Anomaly-Detection)** (final-year project): 2.1M rows of ESA spacecraft telemetry, five detectors (BiLSTM, XGBoost, autoencoder hybrids) when anomalies are 0.39% of the data. Time-ordered evaluation with PR-AUC exposed three channels that leaked labels. The README states plainly that no model beats a one-line rule on the final test year.
+- **[Zero-Knowledge Password Vault](https://github.com/aditya-pavale/Zero-Knowledge-Password-Management-System-with-Symmetric-Encryption-RSA-Sharing-and-Signatures)**: Django app where encryption happens in the browser (AES-256-GCM, Argon2id, RSA sharing and signatures). 61 automated tests plus Bandit, Semgrep and OWASP ZAP scans in GitHub Actions; runs with one command (`./run.sh --demo`).
+- **Issue localization with code-graph retrieval** (code going public soon): ranks a repository's files for a GitHub issue and scores the ranking against the files the real fix changed (124 tasks from fastapi, rich, requests and httpx; no hand labels). Compares BM25, TF-IDF, call-graph propagation and graph plus embeddings, and reports where it still fails.
 
-These three are in private repos for now. I'm happy to walk through the code.
-
-## Projects
+## More projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -27,7 +25,6 @@ More: [Stock Market Prediction](https://github.com/aditya-pavale/stock-market-pr
 ## Experience
 
 - **Systems & HPC Intern, NARL (Dept. of Space, Govt. of India), Dec 2025 - Jan 2026:** ran GPU jobs on the lab's SLURM cluster for a fluid-dynamics project and fixed CUDA and driver version mismatches that stopped jobs from starting.
-- **AI & ML Intern, EduNoVerse Tech Solutions, Jun 2026.**
 
 ## Skills
 
