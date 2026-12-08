@@ -8,7 +8,7 @@ Final-year Computer Science student at Amrita School of Computing, Bengaluru (B.
 
 - **[Satellite Telemetry Anomaly Detection](https://github.com/aditya-pavale/Satellite-Telemetry-Anomaly-Detection)** (final-year project): 2.1M rows of ESA spacecraft telemetry, five detectors (BiLSTM, XGBoost, autoencoder hybrids) when anomalies are 0.39% of the data. Time-ordered evaluation with PR-AUC exposed three channels that leaked labels. The README states plainly that no model beats a one-line rule on the final test year.
 - **[Zero-Knowledge Password Vault](https://github.com/aditya-pavale/Zero-Knowledge-Password-Management-System-with-Symmetric-Encryption-RSA-Sharing-and-Signatures)**: Django app where encryption happens in the browser (AES-256-GCM, Argon2id, RSA sharing and signatures). 61 automated tests plus Bandit, Semgrep and OWASP ZAP scans in GitHub Actions; runs with one command (`./run.sh --demo`).
-- **Issue localization with code-graph retrieval** (code going public soon): ranks a repository's files for a GitHub issue and scores the ranking against the files the real fix changed (124 tasks from fastapi, rich, requests and httpx; no hand labels). Compares BM25, TF-IDF, call-graph propagation and graph plus embeddings, and reports where it still fails.
+- **[Issue localization with code-graph retrieval](https://github.com/aditya-pavale/issue-localization-code-graph-retrieval)**: ranks a repository's files for a GitHub issue and scores the ranking against the files the real fix changed (124 tasks from fastapi, rich, requests and httpx; no hand labels). Compares BM25, TF-IDF, call-graph propagation and graph plus embeddings, and reports where it still fails.
 
 ## More projects
 
